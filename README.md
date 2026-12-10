@@ -19,7 +19,7 @@ scripts/train_news_model.py   retrains and exports assets/news-model.json
 assets/contributions.json   saved copy of the calendar, used if the live one is unreachable
 ```
 
-## Day and night
+ ## Day and night
 
 The switch in the top bar changes theme and remembers the choice. Night is the default. Day colours are the `:root[data-theme="day"]` block in `css/style.css`; the 3D particle colours are `THEMES` in `js/scene.js`.
 
@@ -53,13 +53,6 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Then open http://localhost:8000
 
-## Deploy free on GitHub Pages
-
-1. Create a repo named **`ThunderTA.github.io`** and push these files to `main`.
-2. Repo → Settings → Pages → Source: *Deploy from a branch* → `main` / root.
-3. Live at https://thunderta.github.io in about a minute.
-
-(Netlify or Vercel also work: drag-and-drop the folder, no config needed.)
 
 ## Terminal commands
 
