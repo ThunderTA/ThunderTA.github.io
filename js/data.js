@@ -232,7 +232,7 @@ export const projects = [
       { k: "Categories", v: "4" },
       { k: "Test accuracy, live demo", v: "90.5%" },
     ],
-    links: { demo: "#demo", code: "https://github.com/Vaibhav-Yavalkar/TE-B-Mini-Project-2B-2025-26/tree/main/Group%20No.%2013%20-%20NewsRankAI" },
+    links: { demo: "#demo", live: "https://news-rank-ai.vercel.app/", code: "https://github.com/Vaibhav-Yavalkar/TE-B-Mini-Project-2B-2025-26/tree/main/Group%20No.%2013%20-%20NewsRankAI" },
   },
   {
     id: "studyspaceos",
