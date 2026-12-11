@@ -51,7 +51,7 @@ ES modules don't load from `file://`, so serve the folder:
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open http://localhost:8000
+Then open https://thunderta.github.io/
 
 
 ## Terminal commands
